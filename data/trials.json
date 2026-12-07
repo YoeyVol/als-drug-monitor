@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-11-09T17:24:58.441180Z",
+  "retrievedAt": "2026-12-07T17:05:59.728802Z",
   "scope": "中文精选，非全球全部试验；包含重点研发项目及研究进展卡片关联的药物 / 生物干预登记。登记状态与研究结论分别呈现。",
   "trials": [
     {
@@ -250,7 +250,7 @@
         "PHASE2"
       ],
       "status": "ACTIVE_NOT_RECRUITING",
-      "lastUpdatePosted": "2025-10-22",
+      "lastUpdatePosted": "2026-11-16",
       "hasResults": false,
       "sponsor": "UniQure Biopharma B.V.",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06100276",
@@ -349,7 +349,7 @@
         "PHASE3"
       ],
       "status": "RECRUITING",
-      "lastUpdatePosted": "2026-10-27",
+      "lastUpdatePosted": "2026-11-17",
       "hasResults": false,
       "sponsor": "Prilenia",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07322003",
@@ -530,7 +530,7 @@
         "PHASE2"
       ],
       "status": "ACTIVE_NOT_RECRUITING",
-      "lastUpdatePosted": "2026-09-24",
+      "lastUpdatePosted": "2026-11-23",
       "hasResults": false,
       "sponsor": "Corcept Therapeutics",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05407324",
@@ -548,8 +548,8 @@
       "phase": [
         "PHASE2"
       ],
-      "status": "ACTIVE_NOT_RECRUITING",
-      "lastUpdatePosted": "2026-07-07",
+      "status": "TERMINATED",
+      "lastUpdatePosted": "2026-12-04",
       "hasResults": false,
       "sponsor": "Novartis Pharmaceuticals",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06643481",
@@ -620,6 +620,26 @@
       "studyType": "INTERVENTIONAL"
     },
     {
+      "nctId": "NCT07674667",
+      "title": "FUNCtion ALS: Aiming to Restore UNC13A Function in People Living With ALS",
+      "interventions": [
+        "TRCN-1023"
+      ],
+      "conditions": [
+        "Amyotrophic Lateral Sclerosis"
+      ],
+      "phase": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "status": "RECRUITING",
+      "lastUpdatePosted": "2026-10-14",
+      "hasResults": false,
+      "sponsor": "Trace Neuroscience, Inc.",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07674667",
+      "studyType": "INTERVENTIONAL"
+    },
+    {
       "nctId": "NCT07660614",
       "title": "A Study of LTX-002 in Adult Participants With Amyotrophic Lateral Sclerosis",
       "interventions": [
@@ -633,7 +653,7 @@
         "PHASE2"
       ],
       "status": "RECRUITING",
-      "lastUpdatePosted": "2026-08-18",
+      "lastUpdatePosted": "2026-12-03",
       "hasResults": false,
       "sponsor": "Leal Therapeutics, Inc",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07660614",
@@ -836,7 +856,7 @@
         "PHASE2"
       ],
       "status": "COMPLETED",
-      "lastUpdatePosted": "2026-09-30",
+      "lastUpdatePosted": "2026-12-02",
       "hasResults": true,
       "sponsor": "AL-S Pharma",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05039099",
@@ -900,7 +920,7 @@
         "PHASE3"
       ],
       "status": "COMPLETED",
-      "lastUpdatePosted": "2026-01-28",
+      "lastUpdatePosted": "2026-11-18",
       "hasResults": true,
       "sponsor": "Merit E. Cudkowicz, MD",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05842941",
@@ -922,7 +942,7 @@
         "PHASE1"
       ],
       "status": "NOT_YET_RECRUITING",
-      "lastUpdatePosted": "2026-10-20",
+      "lastUpdatePosted": "2026-11-13",
       "hasResults": false,
       "sponsor": "Eli Lilly and Company",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07883590",
@@ -943,7 +963,7 @@
         "PHASE2"
       ],
       "status": "RECRUITING",
-      "lastUpdatePosted": "2026-10-26",
+      "lastUpdatePosted": "2026-11-12",
       "hasResults": false,
       "sponsor": "Biogen",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07855211",
@@ -1065,6 +1085,194 @@
       "hasResults": false,
       "sponsor": "Liu Qing",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07875972",
+      "studyType": "INTERVENTIONAL"
+    },
+    {
+      "nctId": "NCT03690791",
+      "title": "Efficacy of Cannabinoids in Amyotrophic Lateral Sclerosis or Motor Neurone Disease",
+      "interventions": [
+        "MediCabilis CBD Oil",
+        "Placebo Oil"
+      ],
+      "conditions": [
+        "Amyotrophic Lateral Sclerosis",
+        "Motor Neuron Disease"
+      ],
+      "phase": [
+        "PHASE3"
+      ],
+      "status": "UNKNOWN",
+      "lastUpdatePosted": "2023-04-03",
+      "hasResults": false,
+      "sponsor": "Gold Coast Hospital and Health Service",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03690791",
+      "studyType": "INTERVENTIONAL"
+    },
+    {
+      "nctId": "NCT06527222",
+      "title": "A Study of Ranolazine in ALS",
+      "interventions": [
+        "Ranolazine",
+        "Placebo"
+      ],
+      "conditions": [
+        "Amyotrophic Lateral Sclerosis"
+      ],
+      "phase": [
+        "PHASE2"
+      ],
+      "status": "RECRUITING",
+      "lastUpdatePosted": "2026-11-18",
+      "hasResults": false,
+      "sponsor": "Swathy Chandrashekhar, MBBS",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06527222",
+      "studyType": "INTERVENTIONAL"
+    },
+    {
+      "nctId": "NCT07833618",
+      "title": "A Phase II Study of ALT001 in Patients With Amyotrophic Lateral Sclerosis (ALS)",
+      "interventions": [
+        "ALT001 1.0 μg/kg",
+        "ALT001 2.0 μg/kg",
+        "Placebo"
+      ],
+      "conditions": [
+        "Amyotrophic Lateral Sclerosis (ALS)"
+      ],
+      "phase": [
+        "PHASE2"
+      ],
+      "status": "RECRUITING",
+      "lastUpdatePosted": "2026-11-24",
+      "hasResults": false,
+      "sponsor": "Darwin Origin (Hubei) Biopharmaceutical Co., Ltd.",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07833618",
+      "studyType": "INTERVENTIONAL"
+    },
+    {
+      "nctId": "NCT06903286",
+      "title": "Extension Study of Participants From SPG302-ALS-001",
+      "interventions": [
+        "SPG302"
+      ],
+      "conditions": [
+        "Amyotrophic Lateral Sclerosis (ALS)"
+      ],
+      "phase": [
+        "PHASE2"
+      ],
+      "status": "WITHDRAWN",
+      "lastUpdatePosted": "2026-11-25",
+      "hasResults": false,
+      "sponsor": "Spinogenix",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06903286",
+      "studyType": "INTERVENTIONAL"
+    },
+    {
+      "nctId": "NCT07023835",
+      "title": "Usnoflast Neuromuscular Investigation for Treatment Efficacy in Amyotrophic Lateral Sclerosis",
+      "interventions": [
+        "50 mg Usnoflast",
+        "75 mg Usnoflast",
+        "Placebo"
+      ],
+      "conditions": [
+        "Amyotrophic Lateral Sclerosis (ALS)"
+      ],
+      "phase": [
+        "PHASE2"
+      ],
+      "status": "ACTIVE_NOT_RECRUITING",
+      "lastUpdatePosted": "2026-11-27",
+      "hasResults": false,
+      "sponsor": "Zydus Therapeutics Inc.",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07023835",
+      "studyType": "INTERVENTIONAL"
+    },
+    {
+      "nctId": "NCT05377424",
+      "title": "Adenosine 2A Receptor Antagonism and AIH in ALS",
+      "interventions": [
+        "Consume 20mg of istradefylline",
+        "Placebo counterpart to the istradefylline drug"
+      ],
+      "conditions": [
+        "ALS"
+      ],
+      "phase": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "status": "COMPLETED",
+      "lastUpdatePosted": "2026-11-25",
+      "hasResults": false,
+      "sponsor": "University of Florida",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05377424",
+      "studyType": "INTERVENTIONAL"
+    },
+    {
+      "nctId": "NCT02437110",
+      "title": "HERV-K Suppression Using Antiretroviral Therapy in Volunteers With Amyotrophic Lateral Sclerosis (ALS)",
+      "interventions": [
+        "Darunavir",
+        "Ritonavir",
+        "Dolutegravir",
+        "Tenofovir alafenamide (TAF)"
+      ],
+      "conditions": [
+        "Amyotrophic Lateral Sclerosis"
+      ],
+      "phase": [
+        "PHASE1"
+      ],
+      "status": "COMPLETED",
+      "lastUpdatePosted": "2024-01-09",
+      "hasResults": true,
+      "sponsor": "National Institute of Neurological Disorders and Stroke (NINDS)",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02437110",
+      "studyType": "INTERVENTIONAL"
+    },
+    {
+      "nctId": "NCT05178810",
+      "title": "Study to Investigate the Efficacy and Safety of FAB122 (Daily Oral Edaravone) in Patients With Amyotrophic Lateral Sclerosis",
+      "interventions": [
+        "FAB122",
+        "Placebo"
+      ],
+      "conditions": [
+        "Amyotrophic Lateral Sclerosis"
+      ],
+      "phase": [
+        "PHASE3"
+      ],
+      "status": "COMPLETED",
+      "lastUpdatePosted": "2025-03-18",
+      "hasResults": true,
+      "sponsor": "Ferrer Internacional S.A.",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05178810",
+      "studyType": "INTERVENTIONAL"
+    },
+    {
+      "nctId": "NCT07369076",
+      "title": "A Clinical Trial to Evaluate NB-4746 in Participants With Amyotrophic Lateral Sclerosis.",
+      "interventions": [
+        "NB-4746 High dose",
+        "NB-4746 Low dose",
+        "Placebo",
+        "NB-4746 (Dose TBD)"
+      ],
+      "conditions": [
+        "Amyotrophic Lateral Sclerosis (ALS)"
+      ],
+      "phase": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "status": "RECRUITING",
+      "lastUpdatePosted": "2026-09-17",
+      "hasResults": false,
+      "sponsor": "Nura Bio",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07369076",
       "studyType": "INTERVENTIONAL"
     }
   ]

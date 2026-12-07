@@ -1,8 +1,679 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-11-09",
-  "coverage": "本轮核查：2026-11-02—2026-11-09",
+  "lastUpdated": "2026-12-07",
+  "coverage": "本轮核查：2026-11-30—2026-12-07",
   "items": [
+    {
+      "id": "masitinib-ansm-inspection-update-2026-12",
+      "drug": "Masitinib（AB19001；与 riluzole 联用）",
+      "category": "pipeline",
+      "phase": "III 期（NCT03127267；ClinicalTrials.gov 状态仍列为 Recruiting，登记最后更新于 2025-09-12）",
+      "regulatoryStatus": "AB Science 于 2026-12-01 报告 ANSM 的临床研究质量检查进展；这不是药品上市批准、疗效结果，也不能替代当前运营状态核实。",
+      "findings": "AB Science 表示已收到 ANSM 初步检查报告，计划于 2026-12-02 提交详细答复；最终检查报告预计于 2027 年第一季度出具。公司称将根据最终报告再公布临床研究恢复的具体时间。ClinicalTrials.gov 的 masitinib ALS III 期记录仍显示 Recruiting，但该记录最后更新于 2025-09-12，不能视为本周实时运营确认。",
+      "evidenceType": "申办方公告 · ANSM 检查与临床运营更新",
+      "sourceDate": "2026-12-01",
+      "checkedAt": "2026-12-07",
+      "nctIds": [
+        "NCT03127267"
+      ],
+      "caveat": "这是申办方报告的监管检查及研究运营时间信息，不是 ANSM 或 FDA 的上市决定，也不是临床疗效或安全性结论。ClinicalTrials.gov 的 Recruiting 状态来自较早的 2025-09-12 登记更新，不能据此推断 2026 年 12 月的实际招募或给药情况。",
+      "sources": [
+        {
+          "title": "AB Science：ANSM 检查进展（2026-12-01 官方公告 PDF）",
+          "url": "https://www.ab-science.com/wp-content/uploads/2026/12/CP-Point-Inspection-ANSM-VENG-VF.pdf"
+        },
+        {
+          "title": "ClinicalTrials.gov：Masitinib ALS III 期 / NCT03127267",
+          "url": "https://clinicaltrials.gov/study/NCT03127267"
+        }
+      ]
+    },
+    {
+      "id": "nb4746-toronto-site-expansion-2026-12",
+      "drug": "NB-4746（Nura Bio）",
+      "category": "pipeline",
+      "phase": "1b/2 期（ALS Canada 报告；ClinicalTrials.gov 列为 Phase 1/2）",
+      "regulatoryStatus": "ALS Canada 于 2026-12-02 报告新增多伦多研究中心。ClinicalTrials.gov 记录为 Recruiting、未见结果；登记最后更新于 2026-09-17，不代表该网站在本轮更新了状态。",
+      "findings": "ALS Canada 的 2026 年 11 月临床研究更新（网页发布日期为 2026-12-02）将多伦多列为 NB-4746 试验的新站点。ClinicalTrials.gov 的 NCT07369076 登记显示这项药物研究为 Phase 1/2、Recruiting，尚无结果模块。组织页面没有注明该站点的实际加入日期。",
+      "evidenceType": "ALS Canada · 临床试验地点更新",
+      "sourceDate": "2026-12-02",
+      "checkedAt": "2026-12-07",
+      "nctIds": [
+        "NCT07369076"
+      ],
+      "caveat": "新增站点信息来自组织更新，具体上线日期未说明；ClinicalTrials.gov 最后登记更新早于本周。本条仅记录地点扩展，不是新试验登记、结果披露、疗效证明或监管批准。",
+      "sources": [
+        {
+          "title": "ALS Canada：Clinical Research & Trials Update, November 2026（2026-12-02）",
+          "url": "https://als.ca/news/clinical-research-trials-update-november-2026/"
+        },
+        {
+          "title": "ClinicalTrials.gov：NB-4746 / NCT07369076",
+          "url": "https://clinicaltrials.gov/study/NCT07369076"
+        }
+      ]
+    },
+    {
+      "id": "pridopidine-canada-sites-expansion-2026-12",
+      "drug": "Pridopidine（PREVAiLS；Prilenia）",
+      "category": "pipeline",
+      "phase": "III 期",
+      "regulatoryStatus": "ALS Canada 于 2026-12-02 报告 Hamilton 与 Edmonton 新增研究中心。ClinicalTrials.gov 仍列为 Recruiting，登记最后更新于 2026-11-17；站点公告不代表本周的登记状态变化或药品批准。",
+      "findings": "ALS Canada 的 2026 年 11 月临床研究更新（网页发布日期为 2026-12-02）将 Hamilton 与 Edmonton 列为 pridopidine PREVAiLS III 期试验新增加拿大站点。ClinicalTrials.gov 的 NCT07322003 记录仍为 Recruiting，尚无结果模块。组织页面没有注明两个中心各自实际加入的日期。",
+      "evidenceType": "ALS Canada · 临床试验地点更新",
+      "sourceDate": "2026-12-02",
+      "checkedAt": "2026-12-07",
+      "nctIds": [
+        "NCT07322003"
+      ],
+      "caveat": "来源证明组织在 12 月 2 日发布新增中心信息，但没有提供中心加入的具体日期；ClinicalTrials.gov 登记最后更新日期为 2026-11-17，早于本轮。本条不是新疗效结果、登记状态变化或监管批准。",
+      "sources": [
+        {
+          "title": "ALS Canada：Clinical Research & Trials Update, November 2026（2026-12-02）",
+          "url": "https://als.ca/news/clinical-research-trials-update-november-2026/"
+        },
+        {
+          "title": "ClinicalTrials.gov：Pridopidine PREVAiLS / NCT07322003",
+          "url": "https://clinicaltrials.gov/study/NCT07322003"
+        }
+      ]
+    },
+    {
+      "id": "hml2-antiretroviral-phase1-2026-11",
+      "drug": "联合抗逆转录病毒治疗（tenofovir alafenamide、darunavir、ritonavir、dolutegravir）",
+      "category": "pipeline",
+      "phase": "I 期；已完成，开放标签、非随机",
+      "regulatoryStatus": "2026-11-27 同行评审论文报告 NCT02437110 的 HML-2 生物标志物研究；并非 ALS 药物获批。",
+      "findings": "30 人开始治疗，20 人完成 24 周。24 周血清 HML-2 水平平均下降 30.7%（标准差 28.7%，p=0.0001），停药 4 周后回升；全组 NfL 和 ALSFRS-R 变化率未见显著变化。论文未报告严重不良事件。",
+      "evidenceType": "同行评审 · I 期单臂人体试验",
+      "sourceDate": "2026-11-27",
+      "checkedAt": "2026-11-30",
+      "nctIds": [
+        "NCT02437110"
+      ],
+      "caveat": "样本小、开放标签且无同期对照，失访较多；研究未按临床结局效应设计统计效能，入组选择 HML-2 较高者。生物标志物变化不证明临床获益。",
+      "sources": [
+        {
+          "title": "PubMed：HML-2 靶向联合抗逆转录病毒试验",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43104703/"
+        },
+        {
+          "title": "期刊：Annals of Neurology 原文",
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ana.78414"
+        },
+        {
+          "title": "ClinicalTrials.gov：NCT02437110",
+          "url": "https://clinicaltrials.gov/study/NCT02437110"
+        }
+      ]
+    },
+    {
+      "id": "adore-fnp122-paper-announcement-2026-11",
+      "drug": "FNP122 / FAB122（每日口服 edaravone 100 mg）",
+      "category": "pipeline",
+      "phase": "III 期 ADORE；已完成，登记已有结果",
+      "regulatoryStatus": "Ferrer 于 2026-11-24 宣布完整随机试验结果发表；FNP122 未获欧盟或英国批准，此公告不是新批准。",
+      "findings": "313 人随机，302 人纳入分析。48 周 ALSFRS-R 平均变化 FNP122 组 −12.6 分、安慰剂组 −13.4 分；组间差 0.78 分（95% CI −1.44 至 3.00；p=0.49），主要终点未显著。治疗期间不良事件为 88% 对 85%。",
+      "evidenceType": "申办方发表公告与同行评审随机试验论文",
+      "sourceDate": "2026-11-24",
+      "checkedAt": "2026-11-30",
+      "nctIds": [
+        "NCT05178810"
+      ],
+      "caveat": "主要终点阴性此前已报告，登记结果 2025 年已发布；本条新增论文披露而非首次公布阴性结果。论文在线发表具体日期不明，PubMed 于 11 月 18 日建档，期刊列 12 月刊期；本条日期是 11 月 24 日公司公告日。不能混同不同 edaravone 制剂或视作直接比较。",
+      "sources": [
+        {
+          "title": "Ferrer：ADORE 论文发表公告",
+          "url": "https://www.ferrer.com/en/latest/news/phase-iii-adore-study-results-published-in-the-lancet-neurology-/"
+        },
+        {
+          "title": "PubMed：ADORE 结果摘要",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43051186/"
+        },
+        {
+          "title": "ClinicalTrials.gov：ADORE",
+          "url": "https://clinicaltrials.gov/study/NCT05178810"
+        }
+      ]
+    },
+    {
+      "id": "abbv-cls7262-regimenf-peer-reviewed-2026-11",
+      "drug": "Fosigotifator（ABBV-CLS-7262；HEALEY Regimen F）",
+      "category": "pipeline",
+      "phase": "II/III 期；已完成",
+      "regulatoryStatus": "JAMA Network Open 2026-11-23 在线发表完整随机试验报告；不是新试验或产品批准。",
+      "findings": "论文报告 120 mg 对共享安慰剂的 ALSFRS-R 与生存联合主要终点疾病率比为 1.06（95% 可信区间 0.85–1.32）；主要终点未显示改善。脑脊液 FGF21 生物标志物变化未转化为试验中 ALS 进展改善。",
+      "evidenceType": "同行评审 · 已知随机试验完整报告",
+      "sourceDate": "2026-11-23",
+      "checkedAt": "2026-11-30",
+      "nctIds": [
+        "NCT05740813",
+        "NCT04297683"
+      ],
+      "caveat": "11 月 23 日未提供发表时刻，无法确认晚于上次 09:00 Pacific 监测；该报告与先前追踪的 Regimen F 是同一试验，不能重复当作独立证据。生物标志物变化不等同临床获益。",
+      "sources": [
+        {
+          "title": "JAMA Network Open：Regimen F 完整论文",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13794046/"
+        },
+        {
+          "title": "PubMed：论文记录",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43071379/"
+        },
+        {
+          "title": "ClinicalTrials.gov：Regimen F",
+          "url": "https://clinicaltrials.gov/study/NCT05740813"
+        }
+      ]
+    },
+    {
+      "id": "alt001-phase2-recruiting-2026-11",
+      "drug": "ALT001（脐带间充质干细胞来源蛋白复合物）",
+      "category": "pipeline",
+      "phase": "中国 II 期；登记为招募中",
+      "regulatoryStatus": "NCT07833618 第 2 版登记状态和方案变更；无登记结果，不是疗效证据或批准。",
+      "findings": "2026-11-24 发布的第 2 版将状态由尚未招募改为招募中，研究开始日期由估计 2026-09-01 改为实际 2026-09-15，盲法由四重改为双盲（受试者、研究者）；计划约 150 人。",
+      "evidenceType": "ClinicalTrials.gov · II 期状态 / 方案修订",
+      "sourceDate": "2026-11-24",
+      "checkedAt": "2026-11-30",
+      "nctIds": [
+        "NCT07833618"
+      ],
+      "caveat": "这是中国 II 期研究，不是此前公司报告的另一项中国 I 期试验。登记状态和设计变化不证明疗效或安全性。",
+      "sources": [
+        {
+          "title": "ClinicalTrials.gov：第 1 与 2 版比较",
+          "url": "https://clinicaltrials.gov/study/NCT07833618?tab=history&a=1&b=2"
+        },
+        {
+          "title": "ClinicalTrials.gov：ALT001 II 期",
+          "url": "https://clinicaltrials.gov/study/NCT07833618"
+        }
+      ]
+    },
+    {
+      "id": "spg302-ole-withdrawn-2026-11",
+      "drug": "SPG302（tazbentetol）开放标签延长期",
+      "category": "pipeline",
+      "phase": "II 期；登记改为 Withdrawn",
+      "regulatoryStatus": "NCT06903286 登记状态从 Terminated 改为 Withdrawn；尚无登记结果。",
+      "findings": "2026-11-25 发布的第 6 版显示状态从终止改为撤回；登记说明患者通过同情用药项目治疗、未入组。新版 API 显示实际入组 0，旧版曾列实际入组 16。",
+      "evidenceType": "ClinicalTrials.gov · 试验状态及入组信息修订",
+      "sourceDate": "2026-11-25",
+      "checkedAt": "2026-11-30",
+      "nctIds": [
+        "NCT06903286"
+      ],
+      "caveat": "新旧登记人数、状态和既有实际日期之间存在差异，登记未解释原因；不推断撤回原因或药物疗效。此记录不是单独的 SPG302 扩大用药计划。",
+      "sources": [
+        {
+          "title": "ClinicalTrials.gov：第 5 与 6 版比较",
+          "url": "https://clinicaltrials.gov/study/NCT06903286?tab=history&a=5&b=6"
+        },
+        {
+          "title": "ClinicalTrials.gov：开放标签延长期",
+          "url": "https://clinicaltrials.gov/study/NCT06903286"
+        }
+      ]
+    },
+    {
+      "id": "usnoflast-uniteals-not-recruiting-2026-11",
+      "drug": "Usnoflast（UNITE-ALS）",
+      "category": "pipeline",
+      "phase": "II 期（方案称 IIb）；进行中，非招募中",
+      "regulatoryStatus": "登记状态于 2026-11-27 由招募中变为进行中、非招募中；未发布结果。",
+      "findings": "NCT07023835 第 7 版将状态由 Recruiting 改为 Active, not recruiting；随机双盲试验计划 240 人、36 周对照后开放标签延长期。",
+      "evidenceType": "ClinicalTrials.gov · 招募状态修订",
+      "sourceDate": "2026-11-27",
+      "checkedAt": "2026-11-30",
+      "nctIds": [
+        "NCT07023835"
+      ],
+      "caveat": "登记未说明停止招募原因；不应将其等同试验完成、疗效或产品获批。",
+      "sources": [
+        {
+          "title": "ClinicalTrials.gov：第 6 与 7 版比较",
+          "url": "https://clinicaltrials.gov/study/NCT07023835?tab=history&a=6&b=7"
+        },
+        {
+          "title": "ClinicalTrials.gov：UNITE-ALS",
+          "url": "https://clinicaltrials.gov/study/NCT07023835"
+        }
+      ]
+    },
+    {
+      "id": "istradefylline-aih-completed-2026-11",
+      "drug": "Istradefylline 联合急歇性低氧（AIH）",
+      "category": "pipeline",
+      "phase": "I/II 期；登记为已完成",
+      "regulatoryStatus": "NCT05377424 的新版登记显示已完成，无结果；完成不是 ALS 疗效或批准。",
+      "findings": "2026-11-25 发布的第 11 版将状态由进行中、非招募中改为已完成，研究完成日期由预计 2026-08-31 改为实际 2026-07-31，入组由预计 40 改为实际 28。研究主要涉及安全和呼吸生理指标。",
+      "evidenceType": "ClinicalTrials.gov · 完成状态 / 实际入组更新",
+      "sourceDate": "2026-11-25",
+      "checkedAt": "2026-11-30",
+      "nctIds": [
+        "NCT05377424"
+      ],
+      "caveat": "普通登记页抓取时仍可能显示旧的 2026-03-27 版本；新版历史及 API 显示已完成。未发布组间疗效或安全结果；已有其他适应症批准不意味着此 ALS 干预获批。",
+      "sources": [
+        {
+          "title": "ClinicalTrials.gov：第 10 与 11 版比较",
+          "url": "https://clinicaltrials.gov/study/NCT05377424?tab=history&a=10&b=11"
+        },
+        {
+          "title": "ClinicalTrials.gov API 当前记录",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT05377424"
+        }
+      ]
+    },
+    {
+      "id": "primec-neuralight-biomarker-2026-11",
+      "drug": "PrimeC（ciprofloxacin / celecoxib 缓释复方）",
+      "category": "pipeline",
+      "phase": "IIb 期 PARADIGM；已完成、无登记结果",
+      "regulatoryStatus": "生物标志物合作方 2026-11-25 报告探索性分析；不是新主要临床终点结果或监管批准。",
+      "findings": "NeuraLight 报告 36 人亚组的眼动衍生指标比较：6 个月时公司称 PrimeC 组指标恶化较安慰剂慢，报告 85% effect size，p=0.04；NeuroSense 称需进一步确认。",
+      "evidenceType": "合作方公告 · 探索性生物标志物分析",
+      "sourceDate": "2026-11-25",
+      "checkedAt": "2026-11-30",
+      "nctIds": [
+        "NCT05357950"
+      ],
+      "caveat": "公告未充分定义 85% 指标；样本小且属探索性亚组、生物标志物不等同临床获益，需独立验证。此前 PARADIGM 随机期主要 ALSFRS-R 组间差异未达显著。",
+      "sources": [
+        {
+          "title": "NeuraLight：PARADIGM 生物标志物分析",
+          "url": "https://www.neuralight.ai/news/neuralights-precision-brain-function-biomarkers-detect-statistically-significant-treatment-effect-in-neurosenses-phase-2b-als-clinical-trial"
+        },
+        {
+          "title": "ClinicalTrials.gov：PARADIGM",
+          "url": "https://clinicaltrials.gov/study/NCT05357950"
+        }
+      ]
+    },
+    {
+      "id": "foralumab-dsur-safety-update-2026-11",
+      "drug": "鼻用 foralumab（BANYAN）",
+      "category": "pipeline",
+      "phase": "IIa 期；登记为邀请入组",
+      "regulatoryStatus": "Tiziana 2026-11-27 报告向 FDA 提交年度开发安全更新报告，不是 FDA 对安全性或产品上市的批准。",
+      "findings": "公司称覆盖期内 BANYAN 有 2 名 ALS 患者接受鼻用 foralumab，暴露合计 0.04 患者年；跨多个中枢神经系统项目合计 48.1 患者年无研究药相关严重不良事件。",
+      "evidenceType": "申办方 · 开发安全报告提交公告",
+      "sourceDate": "2026-11-27",
+      "checkedAt": "2026-11-30",
+      "nctIds": [
+        "NCT07688239"
+      ],
+      "caveat": "跨项目汇总安全数据不可当作 ALS 研究特异性估计；ALS 样本仅 2 人，不能证明安全性或疗效。登记无结果。",
+      "sources": [
+        {
+          "title": "Tiziana：年度安全报告公告",
+          "url": "https://ir.tizianalifesciences.com/news-releases/news-release-details/tiziana-life-sciences-files-updated-foralumab-annual-safety"
+        },
+        {
+          "title": "SEC：公司公告原件",
+          "url": "https://www.sec.gov/Archives/edgar/data/1723069/000121390026124334/ea031370101ex99-1.htm"
+        },
+        {
+          "title": "ClinicalTrials.gov：BANYAN",
+          "url": "https://clinicaltrials.gov/study/NCT07688239"
+        }
+      ]
+    },
+    {
+      "id": "tip60-fus-mechanism-2026-11",
+      "drug": "TIP60/KAT5 激活与 FUS K312 乙酰化（潜在靶点，非已具名药物）",
+      "category": "pipeline",
+      "phase": "临床前细胞 / 生化机制研究；无 NCT",
+      "regulatoryStatus": "同行评审实验研究；无患者疗效或 ALS 治疗批准。",
+      "findings": "2026-11-25 论文摘要报告 TIP60 激活促进 ALS 相关 FUS R495X 突变凝聚体经溶酶体途径清除；FUS K312 乙酰化模拟减少异常相分离并减轻突变 FUS 诱导的细胞毒性。",
+      "evidenceType": "同行评审 · 临床前机制与靶点研究",
+      "sourceDate": "2026-11-25",
+      "checkedAt": "2026-11-30",
+      "nctIds": [],
+      "caveat": "仅摘要和有限预览可访问，无法核对完整细胞系、剂量、对照或效应量；未见动物或人体验证，也未报告具体可给药激动剂。",
+      "sources": [
+        {
+          "title": "PubMed：TIP60 与 FUS 凝聚体论文",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43080154/"
+        },
+        {
+          "title": "期刊 DOI",
+          "url": "https://doi.org/10.1242/jcs.265127"
+        }
+      ]
+    },
+    {
+      "id": "dazucorilant-dazals-timeline-2026-11",
+      "drug": "Dazucorilant（CORT113176）",
+      "category": "pipeline",
+      "phase": "II 期；进行中，非招募中",
+      "regulatoryStatus": "ClinicalTrials.gov 第 25 版修订预计完成时间；尚未发布登记结果，不是疗效结果或产品批准。",
+      "findings": "NCT05407324 第 25 版于 2026-11-23 发布：预计主要完成日期由 2026-10 调整为 2026-12-08，预计研究完成日期由 2027-11 调整为 2028-01-11；登记状态仍为 Active, not recruiting。",
+      "evidenceType": "ClinicalTrials.gov · 试验时间表修订",
+      "sourceDate": "2026-11-23",
+      "checkedAt": "2026-11-23",
+      "nctIds": [
+        "NCT05407324"
+      ],
+      "caveat": "日期均为预计值，不能认定试验按期完成；登记修订不证明安全性、疗效或获批。",
+      "sources": [
+        {
+          "title": "ClinicalTrials.gov：第 24 至 25 版比较",
+          "url": "https://clinicaltrials.gov/study/NCT05407324?tab=history&a=24&b=25"
+        },
+        {
+          "title": "ClinicalTrials.gov：DAZALS 登记",
+          "url": "https://clinicaltrials.gov/study/NCT05407324"
+        }
+      ]
+    },
+    {
+      "id": "ranolazine-eligibility-change-2026-11",
+      "drug": "Ranolazine（Ranexa）",
+      "category": "pipeline",
+      "phase": "II 期；登记为招募中",
+      "regulatoryStatus": "登记的排除条件文字和研究访视安排变化；未公布结果，不是 ALS 适应症获批。",
+      "findings": "NCT06527222 第 8 版于 2026-11-18 发布，排除条件中的病程文字由 “Disease duration < 5 years” 改为 “Disease duration > 5 years”；远程研究访视次数由 4 次改为 5 次。试验仍登记为招募中，无结果。",
+      "evidenceType": "ClinicalTrials.gov · 资格标准 / 方案文字修订",
+      "sourceDate": "2026-11-18",
+      "checkedAt": "2026-11-23",
+      "nctIds": [
+        "NCT06527222"
+      ],
+      "caveat": "注册文字方向变化可能影响资格，登记无法说明原因或实际筛选操作；应以研究团队解释为准，勿据此自行判断入组。已有其他适应症的药品不等同于获准治疗 ALS。",
+      "sources": [
+        {
+          "title": "ClinicalTrials.gov：第 7 至第 8 版比较",
+          "url": "https://clinicaltrials.gov/study/NCT06527222?tab=history&a=7&b=8"
+        },
+        {
+          "title": "ClinicalTrials.gov：研究登记",
+          "url": "https://clinicaltrials.gov/study/NCT06527222"
+        }
+      ]
+    },
+    {
+      "id": "dnl343-results-version-2026-11",
+      "drug": "DNL343（HEALEY Regimen G）",
+      "category": "pipeline",
+      "phase": "II/III 期；登记为已完成",
+      "regulatoryStatus": "ClinicalTrials.gov 2026-11-18 发布已存在结果记录的修订版本；不是首次发表结果，也不构成批准。",
+      "findings": "NCT05842941 第 6 至 7 版比较显示已完成试验的结果结局指标模块有修订。结果首次发布于 2026-01-28，本次是既有结果记录更新，并非新试验或首次结果。",
+      "evidenceType": "ClinicalTrials.gov · 既有结果记录修订",
+      "sourceDate": "2026-11-18",
+      "checkedAt": "2026-11-23",
+      "nctIds": [
+        "NCT05842941"
+      ],
+      "caveat": "本条仅记录版本变化，不声称修订本身产生新的疗效结论；不同结果模块的分析分母口径存在差异。注册结果不等于同行评审或上市批准。",
+      "sources": [
+        {
+          "title": "ClinicalTrials.gov：第 6 至第 7 版比较",
+          "url": "https://clinicaltrials.gov/study/NCT05842941?tab=history&a=6&b=7"
+        },
+        {
+          "title": "ClinicalTrials.gov：结果页",
+          "url": "https://clinicaltrials.gov/study/NCT05842941?tab=results"
+        }
+      ]
+    },
+    {
+      "id": "nx210c-seals-nov-analysis-2026",
+      "drug": "NX210c（SEALS）",
+      "category": "pipeline",
+      "phase": "II 期已完成；后续 IIb/III 期为公司计划",
+      "regulatoryStatus": "申办方报告新会议分析；登记已完成、尚无登记结果。尚无 ALS 上市批准。",
+      "findings": "Axoltis 于 2026-11-16 报告 SEALS 的 4 个月追加分析：公司称两个剂量组 ALSFRS-R 月下降斜率较安慰剂低 32%–36%；海报亦显示预设主要生物标志物终点未显著。低基线 NfL 亚组及数字孪生比较属于探索性分析。",
+      "evidenceType": "申办方公告与会议海报 · 追加分析",
+      "sourceDate": "2026-11-16",
+      "checkedAt": "2026-11-23",
+      "nctIds": [
+        "NCT06365216"
+      ],
+      "caveat": "公告仅标注 11 月 16 日，无法确认晚于前次 09:00 Pacific 监测；海报于 11 月 15 日展示。样本较小，主要终点未显著，探索性比较未做多重比较校正；不能确认疗效。公司称 82 人随机，登记实际入组 83 人，口径不同。",
+      "sources": [
+        {
+          "title": "Axoltis：SfN 会议海报",
+          "url": "https://www.axoltis.com/app/uploads/2026/11/POSTER-SFN-91-02-2.pdf"
+        },
+        {
+          "title": "Axoltis：数字孪生海报",
+          "url": "https://www.axoltis.com/app/uploads/2026/11/POSTER-SFN-91-08-2.pdf"
+        },
+        {
+          "title": "ClinicalTrials.gov：SEALS",
+          "url": "https://clinicaltrials.gov/study/NCT06365216"
+        }
+      ]
+    },
+    {
+      "id": "nuz001-regimen-i-ate-2026-11",
+      "drug": "NUZ-001（monepantel）",
+      "category": "pipeline",
+      "phase": "II/III 期 HEALEY Regimen I；登记为进行中、非招募中",
+      "regulatoryStatus": "申办方报告首位受试者进入可选主动治疗延长期；尚未发布登记结果，非疗效结论或上市批准。",
+      "findings": "2026-11-16 申办方报告首名参与者完成 36 周随机安慰剂对照阶段并进入 36 周主动治疗延长期；公司称招募 250 人、预计 2027 年第二季度末公布随机期顶线结果。",
+      "evidenceType": "申办方公告 · 试验执行里程碑",
+      "sourceDate": "2026-11-16",
+      "checkedAt": "2026-11-23",
+      "nctIds": [
+        "NCT07410806",
+        "NCT04297683"
+      ],
+      "caveat": "公告无精确发布时间，无法确认是否晚于 11 月 16 日 09:00 Pacific 监测。公司报告 250 人与登记估计 240 人不同；延长期非同期安慰剂对照，入组进度不能证明疗效。",
+      "sources": [
+        {
+          "title": "Neurizon 公司公告",
+          "url": "https://www.biotechnewswire.ai/202611162852/first-patient-in-the-healey-als-platform-trial-enters-active-treatment-extension.html"
+        },
+        {
+          "title": "ClinicalTrials.gov：Regimen I",
+          "url": "https://clinicaltrials.gov/study/NCT07410806"
+        },
+        {
+          "title": "Neurizon：临床试验",
+          "url": "https://www.neurizon.com/clinical-trials/"
+        }
+      ]
+    },
+    {
+      "id": "tofersen-poland-eap-cohort-2026-11",
+      "drug": "Tofersen（Qalsody；SOD1-ALS）",
+      "category": "pipeline",
+      "phase": "波兰早期用药计划观察队列；非分期随机试验",
+      "regulatoryStatus": "2026-11-16 在线发表真实世界队列研究；FDA 已于 2023 年对 SOD1-ALS 作加速批准，论文不是新的监管决定。",
+      "findings": "论文报告 20 名接受早期用药计划者中 19 人纳入分析，中位治疗 16 个月；13/19 的 ALSFRS-R 稳定或提高。作者报告 3 名患者发生严重治疗相关不良事件；脑脊液 NfL 纵向分析仅 7 人。",
+      "evidenceType": "同行评审 · 单臂前瞻性早期用药随访",
+      "sourceDate": "2026-11-16",
+      "checkedAt": "2026-11-23",
+      "nctIds": [],
+      "caveat": "在线首发日为 11 月 16 日，未查得时刻，无法确认在前次监测之后。无随机同期对照，不能从治疗前后比较单独证明因果疗效；论文未提供 NCT。",
+      "sources": [
+        {
+          "title": "期刊：波兰 tofersen 早期用药队列",
+          "url": "https://journals.viamedica.pl/neurologia_neurochirurgia_polska/article/view/113009"
+        },
+        {
+          "title": "PubMed：论文记录",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43036915/"
+        },
+        {
+          "title": "FDA：2023 年 Qalsody 加速批准",
+          "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-treatment-amyotrophic-lateral-sclerosis-associated-mutation-sod1-gene"
+        }
+      ]
+    },
+    {
+      "id": "riluzole-nanoparticle-invitro-2026-11",
+      "drug": "利鲁唑 / 5-甲氧基色胺纳米递送平台",
+      "category": "pipeline",
+      "phase": "临床前体外概念验证；无 NCT",
+      "regulatoryStatus": "实验性组合纳米制剂并未获批；利鲁唑本身已获批不意味着该新载体获批。",
+      "findings": "2026-11-19 同行评审论文研究葡萄糖胺包覆介孔二氧化硅载体；HEK293T 细胞急性氧化应激实验的活性氧信号降低，人工脂质膜筛查显示较高的表观二氧化硅回收。未在真实血脑屏障、ALS 神经元或动物模型中验证递送或疗效。",
+      "evidenceType": "同行评审 · 临床前材料及体外筛查",
+      "sourceDate": "2026-11-19",
+      "checkedAt": "2026-11-23",
+      "nctIds": [],
+      "caveat": "人工膜不是体内血脑屏障；实验并非 ALS 疾病模型，且高负载配方 72 小时仅回收约 1.51% 标称利鲁唑量。无人体安全性或有效性数据。",
+      "sources": [
+        {
+          "title": "原文：Nanoscale Research Letters",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13785488/"
+        },
+        {
+          "title": "PubMed：论文记录",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43055898/"
+        }
+      ]
+    },
+    {
+      "id": "qrl201-final-anqur-ind-clearance-2026-11",
+      "drug": "QRL-201（STMN2 靶向反义寡核苷酸）",
+      "category": "pipeline",
+      "phase": "ANQUR I/II 期剂量范围研究；ClinicalTrials.gov 将 NCT05633459 列为 I 期",
+      "regulatoryStatus": "申办方称 FDA 已清除美国 IND，允许推进拟议的关键性 CONQUR 试验；这不是上市批准。ANQUR 登记仍为 Active, not recruiting，登记无结果。",
+      "findings": "QurAlis 于 2026-11-16 报告 ANQUR 剂量范围阶段最终数据，并称 FDA 已清除 QRL-201 的美国 IND。申办方报告：第 253 天 10 mg 组 ALSFRS-R 进展相较安慰剂减少 50%（p<0.05）；3 mg 组第 197 天 CSF pNfH 较基线下降 46%（p<0.01）；NfL 较基线下降 18%（3 mg，第 337 天，p<0.01）及 36%（10 mg，第 421 天，p=0.01）。3 mg 组 NfL 相较安慰剂下降 31% 的比较为 p=0.07，并非统计学显著。公司称 ANQUR 已转入仍在进行的开放标签延长期，41 人接受 3 mg 慢性给药；拟于 2027 年上半年启动关键性 CONQUR。",
+      "evidenceType": "申办方新闻稿 · 剂量范围研究临床/生物标志物结果及 IND 清除公告",
+      "sourceDate": "2026-11-16",
+      "checkedAt": "2026-11-16",
+      "nctIds": [
+        "NCT05633459"
+      ],
+      "caveat": "这些是公司新闻稿报告，尚非同行评审发表；ClinicalTrials.gov 仍无结构化结果。公告未给出足够完整的分析细节以独立评估，且其 31% NfL 安慰剂比较 p=0.07。FDA IND 清除仅允许推进研究，不代表安全有效认定或上市批准；CONQUR 是未来计划，尚未启动或公布 NCT 编号。",
+      "sources": [
+        {
+          "title": "QurAlis：QRL-201 美国 IND 清除及 ANQUR 剂量范围最终数据",
+          "url": "https://www.quralis.com/news/quralis-receives-fda-clearance-for-ind-application-of-qrl-201-for-the-treatment-of-als-clearing-a-path-to-initiation-of-pivotal-clinical-trial-in-the-u-s/"
+        },
+        {
+          "title": "ClinicalTrials.gov：ANQUR / NCT05633459",
+          "url": "https://clinicaltrials.gov/study/NCT05633459"
+        },
+        {
+          "title": "ClinicalTrials.gov：NCT05633459 结果页（尚无结果）",
+          "url": "https://clinicaltrials.gov/study/NCT05633459?tab=results"
+        }
+      ]
+    },
+    {
+      "id": "unc13a-splice-correction-preclinical-2026-11",
+      "drug": "UNC13A 剪接修复反义寡核苷酸（新论文中的研究化合物）",
+      "category": "pipeline",
+      "phase": "新研究为临床前；相关 TRCN-1023 项目另为 I/II 期临床试验",
+      "regulatoryStatus": "Nature 于 2026-11-11 发表临床前机制与治疗概念验证；没有报告人体疗效或监管批准。相关 TRCN-1023 试验登记为招募中，尚无结果。",
+      "findings": "Nature 研究显示，在 TDP-43 缺失模型中，遗传修复或剪接转换 ASO 可纠正人源皮层及脊髓运动神经元的 UNC13A 隐匿剪接；ASO 处理恢复了自发/诱发突触囊泡释放、单突触释放概率及神经网络同步，并在人源化小鼠中降低异常剪接。MND Association 同日说明，相关 UNC13A 靶向方法已有一项早期 I/II 期 TRCN-1023 试验；ClinicalTrials.gov 的 NCT07674667 记录实际开始于 2026-08-20，目前招募中。该试验是关联的临床项目，不是论文中的实验，也不能证明人体获益。",
+      "evidenceType": "同行评审 · Nature 临床前研究；MND Association 机构解读",
+      "sourceDate": "2026-11-11",
+      "checkedAt": "2026-11-16",
+      "nctIds": [
+        "NCT07674667"
+      ],
+      "caveat": "研究结果来自培养的人类神经元与人源化小鼠，尚非临床结果。论文中的 ASO 序列/实验化合物不可直接等同于临床候选 TRCN-1023，也不同于既有 AS-241 卡片；相关 NCT07674667 仅用于链接同靶点临床开发项目，其试验登记为 I/II 期、招募中且无结果。",
+      "sources": [
+        {
+          "title": "Nature：UNC13A 剪接修复挽救 TDP-43 缺失引起的突触功能障碍",
+          "url": "https://www.nature.com/articles/s41586-026-11256-2"
+        },
+        {
+          "title": "PubMed：Nature 论文摘要与 2026-11-11 发表日期",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43015463/"
+        },
+        {
+          "title": "MND Association：实验室 UNC13A 修复研究及相关临床项目",
+          "url": "https://www.mndassociation.org/media/latest-news/fault-mnd-cells-fixed-lab-pioneering-research"
+        },
+        {
+          "title": "ClinicalTrials.gov：FUNCtion ALS / TRCN-1023 / NCT07674667",
+          "url": "https://clinicaltrials.gov/study/NCT07674667"
+        }
+      ]
+    },
+    {
+      "id": "emerald-cannabis-als-trial-results-2026-11",
+      "drug": "MediCabilis CBD Oil（CBD / 低含量 THC 大麻提取物）",
+      "category": "pipeline",
+      "phase": "论文称 II 期；ClinicalTrials.gov 登记为 III 期",
+      "regulatoryStatus": "同行评审论文首次报告 NCT03690791 的人体结果；ClinicalTrials.gov 当前为 Unknown（最后已知 Active, not recruiting），未发布登记结果。该论文不构成 FDA 批准。",
+      "findings": "EMERALD 随机、双盲、安慰剂对照试验论文于 2026-11-11 发表。由于 COVID-19 限制等原因仅 17 人入组（大麻提取物 8、安慰剂 9），只有 8 人完成 6 个月治疗（每组 4 人）。治疗结束时调整后的 ALSFRS-R 均值为 31.67 与 34.33，组间差异 -2.66（95% CI -7.25 至 1.92；p=0.18）；论文报告主要终点及次要结局均无显著组间差异，研究因入组不足而统计效能不足，不能证明减缓 ALS 进展。",
+      "evidenceType": "同行评审 · 随机、双盲、安慰剂对照人体试验结果论文",
+      "sourceDate": "2026-11-11",
+      "checkedAt": "2026-11-16",
+      "nctIds": [
+        "NCT03690791"
+      ],
+      "caveat": "样本极小且 17 人中 9 人未完成治疗，主要估计的置信区间宽并跨越无差异；论文称 II 期，而 ClinicalTrials.gov 标为 III 期，保留此来源差异。论文所述探索性事后认知信号样本更小，不能视为确认疗效。登记页最后核查为 2023 年 3 月，状态 Unknown，页面仍无结果；不提供用药建议。",
+      "sources": [
+        {
+          "title": "PubMed：EMERALD 大麻提取物 ALS 试验论文（2026-11-11）",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43022354/"
+        },
+        {
+          "title": "BMJ Neurology Open / PMC：EMERALD 全文及详细结果",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13756276/"
+        },
+        {
+          "title": "ClinicalTrials.gov：EMERALD / NCT03690791",
+          "url": "https://clinicaltrials.gov/study/NCT03690791"
+        }
+      ]
+    },
+    {
+      "id": "nun004-phase2-announcement-2026-11",
+      "drug": "NUN-004（蛋白类 EphA4 抑制剂）",
+      "category": "pipeline",
+      "phase": "澳大利亚 II 期计划；既往为 I/Ib 期研究",
+      "regulatoryStatus": "NuNerve 与昆士兰大学于 2026-11-10 宣布推进 II 期试验；未报告 II 期结果或上市批准。未发现 NCT 编号；澳大利亚登记为 ACTRN12626001318370，当前招募状态未能核实。",
+      "findings": "NuNerve 于 2026-11-10 宣布 NUN-004 将推进至澳大利亚六中心、75 人的 II 期试验，昆士兰大学同日予以确认。按公司方案，受试者以 2:1 随机接受 NUN-004 或安慰剂，先开展 24 周盲法阶段，再进行 24 周开放标签阶段；评估 ALSFRS-R、呼吸、神经肌肉功能、安全性和生物标志物。公告提到的初步稳定/改善信号来自既往小型 I/Ib 期，不是新 II 期结果；未确认首位受试者已入组。",
+      "evidenceType": "申办方 / 大学公告 · II 期开发计划",
+      "sourceDate": "2026-11-10",
+      "checkedAt": "2026-11-16",
+      "nctIds": [],
+      "caveat": "这是试验推进公告，不是有效性结论。澳大利亚登记 ACTRN12626001318370 早于本轮窗口（2026-11-02 注册），本条不将它计为本轮新登记；登记页详细招募状态未能读取，因此不声称目前已经招募或给药。未核实 NCT 编号，不虚构编号。",
+      "sources": [
+        {
+          "title": "NuNerve 原始公告（GlobeNewswire）：NUN-004 推进澳大利亚 II 期",
+          "url": "https://www.globenewswire.com/news-release/2026/11/10/3399225/0/en/australian-als-therapy-aimed-at-halting-disease-progression-and-restoring-function-advances-to-phase-2-trial.html"
+        },
+        {
+          "title": "昆士兰大学：澳大利亚开发 MND 疗法的全国性试验",
+          "url": "https://news.uq.edu.au/2026-11-national-clinical-trial-australian-developed-mnd-therapy"
+        },
+        {
+          "title": "ANZCTR：ACTRN12626001318370",
+          "url": "https://anzctr.org.au/ACTRN12626001318370.aspx"
+        }
+      ]
+    },
+    {
+      "id": "amt162-registry-timeline-revision-2026-11",
+      "drug": "AMT-162（SOD1 靶向 AAV 基因疗法）",
+      "category": "pipeline",
+      "phase": "I/II 期；登记状态为 Active, not recruiting",
+      "regulatoryStatus": "ClinicalTrials.gov 第 14 版修订预计完成日期；状态仍为 Active, not recruiting，未公布结果。这是试验登记计划变化，不是疗效证据或产品批准。",
+      "findings": "NCT06100276 第 14 版于 2026-11-16 发布：预计主要完成日期从 2026-09-30 改为 2030-12-30；预计研究完成日期从 2031-06-30 改为 2031-11-30。研究仍为 I/II 期、Active, not recruiting，ClinicalTrials.gov 无结果。",
+      "evidenceType": "ClinicalTrials.gov · 登记时间表修订",
+      "sourceDate": "2026-11-16",
+      "checkedAt": "2026-11-16",
+      "nctIds": [
+        "NCT06100276"
+      ],
+      "caveat": "这是申办方更新的预计研究时间，不代表临床结局、试验进度已实现或监管决定；登记状态没有改为招募中，且结果尚未公布。",
+      "sources": [
+        {
+          "title": "ClinicalTrials.gov：AMT-162 / NCT06100276",
+          "url": "https://clinicaltrials.gov/study/NCT06100276"
+        },
+        {
+          "title": "ClinicalTrials.gov：NCT06100276 第 13 至第 14 版比较",
+          "url": "https://clinicaltrials.gov/study/NCT06100276?tab=history&a=13&b=14"
+        },
+        {
+          "title": "ClinicalTrials.gov API：NCT06100276 当前记录",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT06100276?format=json"
+        }
+      ]
+    },
     {
       "id": "mbsjp-randomized-study-2026-11",
       "drug": "改良补肾健脾汤（mBSJP，草药复方）",
